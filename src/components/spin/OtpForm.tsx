@@ -13,7 +13,7 @@ interface OtpFormProps {
 export default function OtpForm({
   phone,
   loading,
-  channel = 'sms',
+  channel = 'zalo',
   onVerify,
   onResend,
   onBack,

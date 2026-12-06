@@ -1,7 +1,6 @@
 ---
 // Import the necessary dependencies
 import FooterSocialLink from '@components/ui/links/FooterSocialLink.astro';
-import EmailFooterInput from '@components/ui/forms/input/EmailFooterInput.astro';
 import enStrings from '@utils/navigation.ts';
 import frStrings from '@utils/fr/navigation.ts';
 import Icon from '@components/ui/icons/Icon.astro';
@@ -12,12 +11,6 @@ import { SITE } from '@data/constants';
 const strings = Astro.currentLocale === 'fr' ? frStrings : enStrings;
 
 // Define the variables that will be used in this component
-const sectionThreeTitle: string =
-  Astro.currentLocale === 'fr' ? 'Rester à jour' : 'Stay up to date';
-const sectionThreeContent: string =
-  Astro.currentLocale === 'fr'
-    ? 'Restez informé des derniers outils et des offres exclusives.'
-    : 'Stay updated with the latest tools and exclusive deals.';
 const crafted: string =
   Astro.currentLocale === 'fr' ? 'Fabriqué par' : 'Crafted by';
 ---
@@ -26,7 +19,7 @@ const crafted: string =
   <div
     class="mx-auto w-full max-w-[85rem] px-4 py-10 sm:px-6 lg:px-16 lg:pt-20 2xl:max-w-(--breakpoint-2xl)"
   >
-    <div class="grid grid-cols-2 gap-6 md:grid-cols-4 lg:grid-cols-5">
+    <div class="grid grid-cols-2 gap-6 md:grid-cols-3">
       <div class="col-span-full lg:col-span-1">
         {/* Brand Logo */}
         <BrandLogo class="h-auto w-32" />
@@ -59,18 +52,6 @@ const crafted: string =
         ))
       }
 
-      <div class="col-span-2">
-        <h3 class="font-bold text-neutral-800 dark:text-neutral-200">
-          {sectionThreeTitle}
-        </h3>
-
-        <form>
-          <EmailFooterInput />
-          <p class="mt-3 text-sm text-neutral-600 dark:text-neutral-400">
-            {sectionThreeContent}
-          </p>
-        </form>
-      </div>
     </div>
 
     <div
