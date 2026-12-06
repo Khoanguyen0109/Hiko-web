@@ -15,6 +15,8 @@ import story07 from '@images/story/07-storefront.png';
 import story08 from '@images/story/08-storefront-stools.png';
 import story09 from '@images/story/09-poster-wall.png';
 import story10 from '@images/story/10-interior.png';
+import hvbSeating from '@images/store/huynh-van-banh-seating.jpg';
+import hvbInterior from '@images/store/huynh-van-banh-interior.jpg';
 
 const storyChapters = [
   {
@@ -119,11 +121,32 @@ const storyChapters = [
       },
     ],
   },
+  {
+    step: '06',
+    title: 'Street Bar Huỳnh Văn Bánh',
+    caption:
+      '243 Huỳnh Văn Bánh, Phú Nhuận — mặt tiền Street Bar, đèn vàng và góc ngồi thấp. Thêm một mái nhà, vẫn là Hiko.',
+    reverse: true,
+    layers: [
+      {
+        src: hvbInterior,
+        alt: 'Không gian Hiko Matcha Street Bar tại 243 Huỳnh Văn Bánh, Phú Nhuận',
+        class:
+          'inset-0 z-0 h-[76%] w-[90%] left-[5%] top-[6%]',
+      },
+      {
+        src: hvbSeating,
+        alt: 'Góc ngồi đèn vàng tại Hiko Matcha Huỳnh Văn Bánh',
+        class:
+          'bottom-0 right-0 z-20 h-[48%] w-[58%] rotate-2 md:h-[44%] md:w-[52%]',
+      },
+    ],
+  },
 ];
 
 const description = `Từ một chiếc thùng matcha nhỏ bên vỉa hè, chỉ có hai đứa cùng đứng bán, tụi mình đã đi qua rất nhiều ngày tháng bằng sự kiên trì và ước mơ cháy bỏng.
 
-Từng bước một, Hiko có tiệm nhỏ đầu tiên ở hẻm Lê Văn Sỹ. Rồi tụi mình có thêm những người đồng đội tuyệt vời, nhiều vị khách yêu thương và hôm nay là thêm một mái nhà mới tại Lê Lợi.
+Từng bước một, Hiko có tiệm nhỏ đầu tiên ở hẻm Lê Văn Sỹ. Rồi tụi mình có thêm những người đồng đội tuyệt vời, nhiều vị khách yêu thương — mái nhà trên Lê Lợi, và giờ là Street Bar trên đường Huỳnh Văn Bánh.
 
 Mỗi cột mốc đều có dấu chân của các bạn. Cảm ơn bạn vì đã luôn dõi theo, đồng hành và ủng hộ Hiko từ những ngày đầu tiên. Và hãy cùng tụi mình viết thật nhiều câu chuyện tuyệt vời nữa nhé!
 
@@ -131,7 +154,7 @@ Yêu các bạn nhiều lắm. 🍵`;
 
 const pageTitle = `Câu Chuyện | ${SITE.title}`;
 const metaDescription =
-  'Hành trình Hiko Matcha — từ thùng matcha bên vỉa hè đến hai cửa hàng tại Tân Bình và Gò Vấp.';
+  'Hành trình Hiko Matcha — từ thùng matcha bên vỉa hè đến ba cửa hàng tại Tân Bình, Gò Vấp và Phú Nhuận.';
 const ogTitle = 'Câu chuyện của Hiko | Hiko Matcha';
 ---
 

@@ -4,9 +4,9 @@ export const SITE = {
   title: 'Hiko Matcha',
   tagline: '100% Matcha Nhật — Đậm vị nguyên bản',
   description:
-    'Hiko Matcha – thưởng thức matcha tươi pha theo order tại 2 cửa hàng ở Tân Bình & Gò Vấp, TP.HCM. Đặt hàng qua GrabFood hoặc ghé trực tiếp.',
+    'Hiko Matcha – thưởng thức matcha tươi pha theo order tại 3 cửa hàng ở Tân Bình, Gò Vấp & Phú Nhuận, TP.HCM. Đặt hàng qua GrabFood hoặc ghé trực tiếp.',
   description_short:
-    'Hiko Matcha – matcha tươi pha theo order, 2 cửa hàng tại Tân Bình & Gò Vấp, TP.HCM.',
+    'Hiko Matcha – matcha tươi pha theo order, 3 cửa hàng tại Tân Bình, Gò Vấp & Phú Nhuận, TP.HCM.',
   url: 'https://hikomatcha.vn',
   author: 'Hiko Matcha',
 };
@@ -60,6 +60,22 @@ export const SEO = {
           longitude: 106.6857471,
         },
       },
+      {
+        '@type': 'Place',
+        name: 'Hiko Matcha – Phú Nhuận',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: '243 Huỳnh Văn Bánh',
+          addressLocality: 'Phú Nhuận',
+          addressRegion: 'TP. Hồ Chí Minh',
+          addressCountry: 'VN',
+        },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: 10.791579,
+          longitude: 106.676905,
+        },
+      },
     ],
     sameAs: [
       'https://www.facebook.com/profile.php?id=61575083366149',
@@ -75,7 +91,7 @@ export const OG = {
   url: SITE.url,
   title: 'Hiko Matcha – Matcha Coco & Trái Cây Tươi | TP.HCM',
   description:
-    'Thưởng thức matcha tươi pha theo order — Matcha Coco, Cold Whisk, fruit lattes. Hai cửa hàng tại Tân Bình & Gò Vấp. Đặt qua Grab ngay!',
+    'Thưởng thức matcha tươi pha theo order — Matcha Coco, Cold Whisk, fruit lattes. Ba cửa hàng tại Tân Bình, Gò Vấp & Phú Nhuận. Đặt qua Grab ngay!',
   image: ogImageSrc,
 };
 

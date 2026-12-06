@@ -6,6 +6,11 @@ const SWATCHES = ['#B9D77A', '#D7F0E2', '#F5E7CF', '#82CFA1', '#FFF8E8', '#4DB77
 
 const PUBLISHED_PLACES = [
   {
+    match: 'huỳnh văn bánh',
+    address: '243 Huỳnh Văn Bánh, Phú Nhuận',
+    mapUrl: 'https://maps.app.goo.gl/mz9WM5Ky6Sobowdd8',
+  },
+  {
     match: 'lê lợi',
     address: '101 Lê Lợi, P. Hạnh Thông, Gò Vấp',
     mapUrl: 'https://maps.app.goo.gl/Akt6yLFQ7qmyftWG7',
