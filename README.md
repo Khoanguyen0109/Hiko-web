@@ -647,7 +647,7 @@ We deploy our project on [Vercel](https://vercel.com), capitalizing on their rob
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; [other-directives]"
+          "value": "default-src 'self'; frame-src 'self' https://maps.google.com https://www.google.com; [other-directives]"
         },
         "Additional security headers..."
       ]
